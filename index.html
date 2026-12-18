@@ -158,6 +158,55 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       mask-image: radial-gradient(ellipse 94% 94% at 50% 50%, #000 72%, rgba(0, 0, 0, 0.45) 90%, transparent 100%);
     }
   </style>
+  <script>
+    (() => {
+      const localizeImage = (image) => {
+        const source = image.dataset.stitchOriginalSrc || '';
+        const originalPath = source.split('===').pop();
+        let localPath;
+
+        if (image.alt === 'Portrait of Mohammed Yousha Khan') {
+          localPath = './Yousha.jpeg';
+        } else if (image.alt === 'International Islamic University Malaysia (IIUM) logo') {
+          localPath = './images.jpg';
+        } else if (image.alt === 'Synaptix Hub logo') {
+          localPath = './Synaptix%20Logo.jpeg';
+        } else if (image.alt === 'CodeWave Hub (CWH) logo') {
+          localPath = './Official-No-bg.png';
+        } else {
+          const match = originalPath.match(
+            /whatsapp-image-(\d{4}-\d{2}-\d{2})-at-(\d{1,2})-(\d{2})-(\d{2})-(am|pm)-[a-f0-9]+\.jpg$/i
+          );
+          if (!match) return;
+
+          const [, date, hour, minute, second, period] = match;
+          const filename = `WhatsApp Image ${date} at ${hour}.${minute}.${second} ${period.toUpperCase()}.jpeg`;
+          localPath = `./${encodeURIComponent(filename)}`;
+        }
+
+        image.loading = image.alt === 'Portrait of Mohammed Yousha Khan' ? 'eager' : 'lazy';
+        image.decoding = 'async';
+        if (image.loading === 'eager') image.setAttribute('fetchpriority', 'high');
+        image.src = localPath;
+      };
+
+      const observer = new MutationObserver((records) => {
+        records.forEach((record) => {
+          record.addedNodes.forEach((node) => {
+            if (node.nodeType !== 1) return;
+            if (node.matches('img[data-stitch-original-src]')) localizeImage(node);
+            node.querySelectorAll('img[data-stitch-original-src]').forEach(localizeImage);
+          });
+        });
+      });
+
+      observer.observe(document.documentElement, { childList: true, subtree: true });
+      document.addEventListener('DOMContentLoaded', () => {
+        document.querySelectorAll('img[data-stitch-original-src]').forEach(localizeImage);
+        observer.disconnect();
+      });
+    })();
+  </script>
 </head>
 <body class="bg-light-surface text-light-on-surface antialiased">
   <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
