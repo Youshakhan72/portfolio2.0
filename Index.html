@@ -1,0 +1,783 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohammed Yousha Khan — Resume &amp; Portfolio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="fb7cb795c9d53272===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#972B16',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B8432B',
+        'light-on-primary-container': '#FFE6E1',
+        'light-secondary': '#376476',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B9E6FB',
+        'light-on-secondary-container': '#1D4C5D',
+        'light-tertiary': '#005971',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#007391',
+        'light-on-tertiary-container': '#D0F0FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F4',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FCF9F4',
+        'light-surface-dim': '#DCDAD5',
+        'light-surface-bright': '#FCF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EE',
+        'light-surface-container': '#F0EDE9',
+        'light-surface-container-high': '#EBE8E3',
+        'light-surface-container-highest': '#E5E2DD',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#FCDBD4',
+        'light-on-surface-variant': '#58413D',
+        'light-outline': '#8B716B',
+        'light-outline-variant': '#DFBFB9',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F3F0EB',
+        'light-inverse-primary': '#FFB4A4',
+        'dark-primary': '#FFB4A4',
+        'dark-on-primary': '#640D00',
+        'dark-primary-container': '#B8432B',
+        'dark-on-primary-container': '#FFE6E1',
+        'dark-secondary': '#A0CDE1',
+        'dark-on-secondary': '#003545',
+        'dark-secondary-container': '#204E5F',
+        'dark-on-secondary-container': '#92BFD3',
+        'dark-tertiary': '#7FD1F3',
+        'dark-on-tertiary': '#003545',
+        'dark-tertiary-container': '#007391',
+        'dark-on-tertiary-container': '#D0F0FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131411',
+        'dark-on-background': '#E5E2DD',
+        'dark-surface': '#131411',
+        'dark-surface-dim': '#131411',
+        'dark-surface-bright': '#393936',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2A2A27',
+        'dark-surface-container-highest': '#353532',
+        'dark-on-surface': '#E5E2DD',
+        'dark-surface-variant': '#58413D',
+        'dark-on-surface-variant': '#DFBFB9',
+        'dark-outline': '#A78A84',
+        'dark-outline-variant': '#58413D',
+        'dark-inverse-surface': '#E5E2DD',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#A83821',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; }
+    .collage-merge-img {
+      -webkit-mask-image: radial-gradient(ellipse 94% 94% at 50% 50%, #000 72%, rgba(0, 0, 0, 0.45) 90%, transparent 100%);
+      mask-image: radial-gradient(ellipse 94% 94% at 50% 50%, #000 72%, rgba(0, 0, 0, 0.45) 90%, transparent 100%);
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Editorial Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-[1200px] mx-auto px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <a href="#top" class="flex items-center gap-gutter-sm group">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-primary text-light-on-primary font-headline text-title-md" data-design-text-token="title-md">MYK</span>
+          <div class="flex flex-col">
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Mohammed Yousha Khan</span>
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Hyderabad, India • B.E. IT ’27</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="#spotlight" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Impact</a>
+          <a href="#dossier" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Experience</a>
+          <a href="#projects-section" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Projects</a>
+          <a href="#skills-education" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Skills &amp; Education</a>
+          <a href="#events-collage" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Glimpses</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-icon -->
+          <button id="copy-email-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Copy email address" title="Copy youshakhanstudent@gmail.com" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary hover:text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span id="copy-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+          </button>
+
+          <!-- COMPONENT: button-with-icon -->
+          <a href="mailto:youshakhanstudent@gmail.com" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Contact Me</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1 max-w-[1200px] w-full mx-auto px-page-margin py-gutter-xl flex flex-col gap-section">
+
+      <!-- Hero Identity & Impact Spotlight -->
+      <section id="spotlight" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+        <!-- Left Identity Column -->
+        <div class="lg:col-span-7 flex flex-col justify-between gap-gutter-lg bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-xl">
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex flex-col sm:flex-row items-start gap-gutter-lg">
+              <div class="w-36 h-44 sm:w-44 sm:h-52 shrink-0 rounded border border-light-outline-variant overflow-hidden bg-light-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCM7Y0Ze1zwz0rmgAkrssxeEoZz30FtntUDMulU0lPU564X98J1eboaQ00wxhoGJbtb--iXrzwoiEDs7SvQEkPxn691T01qGGKtmbzsokwbX0c5oH8TVxEzsrdOOWGAvQ8oII21P15EFYtngLMdsmY2op4_DCV9xmw6jUb3gpNni-167Wuoy2pWJe8ti56AlBfIVVvI7Uf7lqt9IRkRR-c48rjRJGsX6d4S_whhMu17i4ldTPkVhSWsfA" alt="Portrait of Mohammed Yousha Khan" class="w-full h-full object-cover object-top" data-stitch-original-src="1ac2fb347a1a7fe9===../../uploads/whatsapp-image-2026-07-27-at-11-41-20-pm-ed9e75.jpg">
+              </div>
+              <div class="flex flex-col gap-gutter-sm min-w-0">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <!-- COMPONENT: chip-with-icon -->
+                  <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant">
+                    <span class="material-symbols-outlined text-label-lg" aria-hidden="true">school</span>
+                    <span class="font-label text-label-md tabular-nums" data-design-text-token="label-md">B.E. Information Technology • Class of 2027</span>
+                  </span>
+                  <span data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" class="inline-flex items-center px-gutter-md py-gutter-xs rounded bg-light-secondary-container text-light-on-secondary-container border border-light-secondary">
+                    <span class="font-label text-label-md" data-design-text-token="label-md">Open to IT &amp; AI/ML Roles</span>
+                  </span>
+                </div>
+
+                <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+                  Mohammed Yousha Khan
+                </h1>
+
+                <p class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">
+                  AI/ML Builder • Software Developer • Tech Community &amp; Hackathon Lead
+                </p>
+              </div>
+            </div>
+
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-lg">
+              Final-year IT Engineering student at Lords Institute of Engineering and Technology, combining hands-on AI/ML development and international research experience with Pan-India hackathon leadership.
+            </p>
+          </div>
+
+          <div class="pt-gutter-md border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <!-- COMPONENT: button-secondary -->
+              <a href="https://github.com/Youshakhan72" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary hover:text-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">code</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">GitHub</span>
+              </a>
+
+              <a href="https://linkedin.com/in/mohammed-yousha-khan-868a912a6" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:border-light-primary hover:text-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">work</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">LinkedIn</span>
+              </a>
+            </div>
+
+            <span id="copy-feedback" class="font-label text-label-md text-light-secondary tabular-nums" data-design-text-token="label-md">
+              youshakhanstudent@gmail.com
+            </span>
+          </div>
+        </div>
+
+        <!-- Right Impact Spotlight Card -->
+        <aside class="lg:col-span-5 flex flex-col justify-between gap-gutter-md bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Key Impact Highlights</span>
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+              HackPrix Pan-India Scale &amp; National Recognition
+            </h2>
+          </div>
+
+          <!-- Featured HackPrix Callout -->
+          <div class="bg-light-primary-container text-light-on-primary-container rounded p-gutter-lg flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-headline text-headline-lg tabular-nums" data-design-text-token="headline-lg">4,000+</span>
+              <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">Pan-India Reach</span>
+            </div>
+            <p class="font-title text-title-md" data-design-text-token="title-md">Main Organizer &amp; Lead — HackPrix Hackathon</p>
+            <p class="font-body text-body-md text-pretty" data-design-text-token="body-md">
+              Directed Seasons 1 &amp; 2 across operations, partner outreach, and national student engagement reaching nearly 4,000+ students across India.
+            </p>
+          </div>
+
+          <!-- Supporting Metrics Grid -->
+          <div class="grid grid-cols-2 gap-gutter-md">
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+              <span class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">1st Prize</span>
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">National AI Hackathon</span>
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">AgroBuddy (Jan 2026)</span>
+            </div>
+
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+              <span class="font-headline text-headline-md text-light-secondary tabular-nums" data-design-text-token="headline-md">IIUM</span>
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Malaysia Internship</span>
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">AI &amp; Deep Learning</span>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <!-- Interactive Tabbed Resume Showcase -->
+      <section id="dossier" class="flex flex-col gap-gutter-lg">
+        <!-- COMPONENT: tabs-horizontal -->
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="w-full">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md border-b border-light-outline-variant mb-gutter-xl pb-gutter-xs">
+            <div role="tablist" aria-label="Resume sections" class="flex flex-wrap items-center gap-gutter-lg">
+              <button role="tab" id="tab-all" aria-selected="true" aria-controls="panel-all" tabindex="0" data-tab-target="all" class="resume-tab pb-gutter-sm border-b-2 border-light-primary text-light-primary font-label text-label-lg transition-colors duration-state-change ease-state-change cursor-pointer">
+                <span data-design-text-token="label-lg">Complete Dossier</span>
+              </button>
+              <button role="tab" id="tab-leadership" aria-selected="false" aria-controls="panel-leadership" tabindex="-1" data-tab-target="leadership" class="resume-tab pb-gutter-sm border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change cursor-pointer">
+                <span data-design-text-token="label-lg">Experience &amp; Hackathons</span>
+              </button>
+              <button role="tab" id="tab-projects" aria-selected="false" aria-controls="panel-projects" tabindex="-1" data-tab-target="projects" class="resume-tab pb-gutter-sm border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change cursor-pointer">
+                <span data-design-text-token="label-lg">Projects &amp; Research</span>
+              </button>
+              <button role="tab" id="tab-credentials" aria-selected="false" aria-controls="panel-credentials" tabindex="-1" data-tab-target="credentials" class="resume-tab pb-gutter-sm border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change cursor-pointer">
+                <span data-design-text-token="label-lg">Skills &amp; Education</span>
+              </button>
+              <button role="tab" id="tab-glimpses" aria-selected="false" aria-controls="panel-glimpses" tabindex="-1" data-tab-target="glimpses" class="resume-tab pb-gutter-sm border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change cursor-pointer">
+                <span data-design-text-token="label-lg">Event Glimpses</span>
+              </button>
+            </div>
+
+            <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">
+              2 Research Papers • 6+ Hackathons Led/Mentored
+            </span>
+          </div>
+
+          <!-- Section 1: Experience, Internship & Hackathon Leadership -->
+          <div id="experience-block" class="resume-section flex flex-col gap-gutter-lg mb-section" data-category="leadership">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <h2 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Experience &amp; Hackathon Leadership</h2>
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Community Building • International Training</span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+              <!-- HackPrix Card -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <header class="flex items-start justify-between gap-gutter-sm">
+                    <div class="flex flex-col gap-gutter-xs">
+                      <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Main Organizer &amp; Lead — HackPrix</h3>
+                      <p class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Seasons 1 &amp; 2 • 4,000+ Students Pan-India</p>
+                    </div>
+                    <span class="px-gutter-sm py-gutter-xs rounded bg-light-surface-variant text-light-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">Flagship</span>
+                  </header>
+                  <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface-variant list-disc pl-gutter-md text-pretty">
+                    <li data-design-text-token="body-md">Spearheaded end-to-end event operations, participant engagement, and national outreach reaching nearly 4,000+ students across India.</li>
+                    <li data-design-text-token="body-md">Managed judging pipelines, sponsor/community partnerships, and multi-track execution across Seasons 1 and 2.</li>
+                  </ul>
+                </div>
+              </article>
+
+              <!-- IIUM Malaysia Internship Card -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="pb-gutter-xs border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrDtOIeV_Dcel1FUtepZ28nHvOIoZm1UaE1JQoKx8qGxjFGm5MHcvAaInoq8WJ7MJWBtHY0OhwrqhEj5U0SPw63DeuchjHxzD7czG-_rsMNJSMkvSATZe8AHx4EhVfLR7wsXBeWAkNJ4USvUQtsCl5MdDXDG1OWJ8L9gkgehaS7s9vtazQH_AQoCnXyi6xB5aBcwCJouyLRswefxj2Vc7_A7F1gP_LxGTdingNU5FJgTKyl5wSBa9tIcwQ" alt="International Islamic University Malaysia (IIUM) logo" class="h-8 w-auto max-w-full object-contain" data-stitch-original-src="63a9fda6af4650e6===../../uploads/images-af4e42.jpg">
+                    <span class="px-gutter-sm py-gutter-xs rounded bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm shrink-0" data-design-text-token="label-sm">15 Days</span>
+                  </div>
+                  <header class="flex flex-col gap-gutter-xs">
+                    <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">AI &amp; Deep Learning Intern</h3>
+                    <p class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">International Islamic University Malaysia (IIUM)</p>
+                  </header>
+                  <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface-variant list-disc pl-gutter-md text-pretty">
+                    <li data-design-text-token="body-md">Completed an intensive international internship focused on Artificial Intelligence and Deep Learning architectures.</li>
+                    <li data-design-text-token="body-md">Collaborated with international faculty and peers on applied machine learning workflows and academic research.</li>
+                  </ul>
+                </div>
+              </article>
+
+              <!-- CodeWave Hub Card -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="pb-gutter-xs border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrCFKxPrXMvZGJ7UkWQpxhSy48D3Hq40wFzQ0fhNBSE5_onjJDY_ACnJJ6tDMJNHAMRlK6jvVTcBeioDtlD69JejVTWgXCkB-enbcasUZ_gctunn9TGI3rAoqH8VbZNj16jkT5vs7IyMnaVhrbhg6pX1Ay7pBV9kqD3-ln9DQcwbpzFbTxIlViroLvMEmfvmME7dY9Xut5GtIXoUa-vC2pgBtl0046nyA7D0pxxdYS35GcGxv6lL51lMWTc" alt="CodeWave Hub (CWH) logo" class="h-10 w-auto object-contain" data-stitch-original-src="3615b5da2b036f49===../../uploads/official-no-bg-e7730a.png">
+                    <span class="px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-sm shrink-0" data-design-text-token="label-sm">Student Tech Club</span>
+                  </div>
+                  <header class="flex flex-col gap-gutter-xs">
+                    <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Lead — CodeWave Hub (Student Tech Club)</h3>
+                    <p class="font-label text-label-md text-light-on-surface-variant text-balance" data-design-text-token="label-md">Lords Institute of Engineering and Technology (LIET)</p>
+                  </header>
+                  <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface-variant list-disc pl-gutter-md text-pretty">
+                    <li data-design-text-token="body-md">Lead campus developer community focused on technical workshops, hackathons, speaker sessions, and student recruitment.</li>
+                    <li data-design-text-token="body-md">Coordinate external tech community partnerships, member onboarding, and event documentation.</li>
+                  </ul>
+                </div>
+              </article>
+
+              <!-- Synaptix Hub Card -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="pb-gutter-xs border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrCyJo1pLD3nJQ5lIUDDLkysmq0Dw2SVhziI2ZlsMa76tdJYUfugPKhbqD7WNO6s-DZSWj-TQ0UBK5Q2YC2sOfcharHoPgw9seGihgnkJqSLfnUgJJdm8qihzWtimw9-xjDMY-Z5HVO8o1xbLIX7gySyAPFaLGUp1OMDbt13YtGCPTBta7loTzCKxq0sKMMdVkFd6lK-Y8_6FHK4QjKHc0-WBRCMezDDRF2QTPsMEELD9qIldhZRj9zN1ws" alt="Synaptix Hub logo" class="h-10 w-10 rounded object-cover border border-light-outline-variant" data-stitch-original-src="b521feae9bbad762===../../uploads/whatsapp-image-2026-12-18-at-4-21-41-pm-6999a6.jpg">
+                    <span class="px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-sm shrink-0" data-design-text-token="label-sm">Founder</span>
+                  </div>
+                  <header class="flex flex-col gap-gutter-xs">
+                    <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Founder — Synaptix Hub</h3>
+                    <p class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Peer-to-Peer Learning Student Initiative</p>
+                  </header>
+                  <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface-variant list-disc pl-gutter-md text-pretty">
+                    <li data-design-text-token="body-md">Founded a student-oriented peer learning club to foster technical collaboration, innovation, and hands-on building.</li>
+                    <li data-design-text-token="body-md">Connects students with real-world developer opportunities, hackathons, and mentorship circles.</li>
+                  </ul>
+                </div>
+              </article>
+            </div>
+
+            <!-- Community Judging, Mentoring & Speaking Strip -->
+            <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Hackathon Judging, Mentoring &amp; Speaking</h3>
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Pan-India &amp; International Events</span>
+              </div>
+              <div class="flex flex-wrap gap-gutter-sm">
+                <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Organizer &amp; Ex-Lead • HackPrix S1 &amp; S2</span>
+                <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Organizer, Judge &amp; Mentor • AppFusion 2.0</span>
+                <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Mentor • Summer SaaS 2026 @ BITS Pilani</span>
+                <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Judge &amp; Mentor • DeVQueens Hackathon</span>
+                <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Staff &amp; Organizer • CodeDay 2024 Hyderabad (US)</span>
+                <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Panelist &amp; Tech Speaker</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section 2: Featured Projects & Research Publications -->
+          <div id="projects-section" class="resume-section flex flex-col gap-gutter-lg mb-section" data-category="projects">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <h2 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Projects &amp; Research</h2>
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">AI/ML Systems • Conference Papers</span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+              <!-- Project 1: AgroBuddy -->
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <header class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">1st Prize • National AI Hackathon</span>
+                    <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">AgroBuddy — AI for Agriculture</h3>
+                  </header>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    AI-driven agricultural and rural support system built to deliver accessible, real-world farming intelligence. Awarded 1st Place at “The Future is AI…” hosted by Vardhaman College.
+                  </p>
+                </div>
+                <footer class="pt-gutter-md border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                  <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">Jan 2026</span>
+                  <span class="px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-md" data-design-text-token="label-md">Applied AI</span>
+                </footer>
+              </article>
+
+              <!-- Project 2: Metro Route ML Research -->
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <header class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm uppercase text-light-secondary" data-design-text-token="label-sm">ICESAIA-2026 Conference Paper</span>
+                    <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Metro Route Optimization &amp; ML Delay Prediction</h3>
+                  </header>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Comparative study of graph algorithms paired with machine learning delay prediction for urban metro transit routing. Presented at the 2026 International Conference on Electronic Systems and AI Applications.
+                  </p>
+                </div>
+                <footer class="pt-gutter-md border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                  <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">2026 • Presented</span>
+                  <span class="px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-md" data-design-text-token="label-md">Graph + ML</span>
+                </footer>
+              </article>
+
+              <!-- Project 3: Decentralized Healthcare -->
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <header class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Academic Architecture</span>
+                    <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Decentralized Healthcare Intelligence Framework</h3>
+                  </header>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Blockchain-backed electronic medical-record lifecycle architecture exploring tamper-evident data integrity, decentralized sharing, and ML-assisted clinical intelligence.
+                  </p>
+                </div>
+                <footer class="pt-gutter-md border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                  <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Paper #2 In Progress</span>
+                  <span class="px-gutter-sm py-gutter-xs rounded bg-light-surface-container text-light-on-surface font-label text-label-md" data-design-text-token="label-md">Blockchain + ML</span>
+                </footer>
+              </article>
+            </div>
+          </div>
+
+          <!-- Section 3: Technical Skills & Education -->
+          <div id="skills-education" class="resume-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch" data-category="credentials">
+            <!-- Technical Skills (7 cols) -->
+            <div class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-xl flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Technical Skills &amp; Core Strengths</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Full-stack web development, applied AI/ML tooling, and large-scale event operations.
+                </p>
+              </div>
+
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Programming &amp; Web Development</span>
+                  <div class="flex flex-wrap gap-gutter-xs">
+                    <span class="px-gutter-md py-gutter-xs rounded bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-md" data-design-text-token="label-md">Python</span>
+                    <span class="px-gutter-md py-gutter-xs rounded bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-md" data-design-text-token="label-md">JavaScript</span>
+                    <span class="px-gutter-md py-gutter-xs rounded bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-md" data-design-text-token="label-md">React</span>
+                    <span class="px-gutter-md py-gutter-xs rounded bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-md" data-design-text-token="label-md">Tailwind CSS</span>
+                    <span class="px-gutter-md py-gutter-xs rounded bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-md" data-design-text-token="label-md">HTML5 &amp; CSS3</span>
+                  </div>
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm uppercase text-light-secondary" data-design-text-token="label-sm">AI &amp; Machine Learning</span>
+                  <div class="flex flex-wrap gap-gutter-xs">
+                    <span class="px-gutter-md py-gutter-xs rounded bg-light-secondary-container text-light-on-secondary-container border border-light-secondary font-label text-label-md" data-design-text-token="label-md">Machine Learning</span>
+                    <span class="px-gutter-md py-gutter-xs rounded bg-light-secondary-container text-light-on-secondary-container border border-light-secondary font-label text-label-md" data-design-text-token="label-md">Deep Learning</span>
+                    <span class="px-gutter-md py-gutter-xs rounded bg-light-secondary-container text-light-on-secondary-container border border-light-secondary font-label text-label-md" data-design-text-token="label-md">PyTorch</span>
+                    <span class="px-gutter-md py-gutter-xs rounded bg-light-secondary-container text-light-on-secondary-container border border-light-secondary font-label text-label-md" data-design-text-token="label-md">OpenCV</span>
+                    <span class="px-gutter-md py-gutter-xs rounded bg-light-secondary-container text-light-on-secondary-container border border-light-secondary font-label text-label-md" data-design-text-token="label-md">YOLO</span>
+                  </div>
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Tools, Platforms &amp; Leadership</span>
+                  <div class="flex flex-wrap gap-gutter-xs">
+                    <span class="px-gutter-md py-gutter-xs rounded bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant font-label text-label-md" data-design-text-token="label-md">Git &amp; GitHub</span>
+                    <span class="px-gutter-md py-gutter-xs rounded bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant font-label text-label-md" data-design-text-token="label-md">Vite</span>
+                    <span class="px-gutter-md py-gutter-xs rounded bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant font-label text-label-md" data-design-text-token="label-md">Vercel</span>
+                    <span class="px-gutter-md py-gutter-xs rounded bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant font-label text-label-md" data-design-text-token="label-md">VS Code</span>
+                    <span class="px-gutter-md py-gutter-xs rounded bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant font-label text-label-md" data-design-text-token="label-md">Event Operations</span>
+                    <span class="px-gutter-md py-gutter-xs rounded bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant font-label text-label-md" data-design-text-token="label-md">Public Speaking</span>
+                    <span class="px-gutter-md py-gutter-xs rounded bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant font-label text-label-md" data-design-text-token="label-md">Mentoring</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Education Timeline (5 cols) -->
+            <div class="lg:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-xl flex flex-col gap-gutter-lg">
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Education</h2>
+
+              <div class="flex flex-col gap-gutter-md">
+                <div class="pb-gutter-md border-b border-light-outline-variant flex flex-col gap-gutter-xs">
+                  <div class="flex items-baseline justify-between gap-gutter-sm">
+                    <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">B.E. Information Technology</h3>
+                    <span class="font-label text-label-sm text-light-primary tabular-nums" data-design-text-token="label-sm">Exp. 2027</span>
+                  </div>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Lords Institute of Engineering and Technology, Hyderabad</p>
+                  <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Focus: Software Dev, AI &amp; Machine Learning</span>
+                </div>
+
+                <div class="pb-gutter-md border-b border-light-outline-variant flex flex-col gap-gutter-xs">
+                  <div class="flex items-baseline justify-between gap-gutter-sm">
+                    <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Intermediate (MPC)</h3>
+                    <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">2021–2023</span>
+                  </div>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Sri Chaitanya Jr. College, Hyderabad</p>
+                  <span class="font-label text-label-md text-light-secondary tabular-nums" data-design-text-token="label-md">CGPA: 7.64</span>
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-baseline justify-between gap-gutter-sm">
+                    <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Secondary School (CBSE)</h3>
+                    <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">2018–2021</span>
+                  </div>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Madina High School, Himayath Nagar, Hyderabad</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section 4: Event Glimpses Collage -->
+          <div id="events-collage" class="resume-section flex flex-col gap-gutter-lg mt-section" data-category="glimpses">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <h2 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Event Glimpses &amp; Community Collage</h2>
+              <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">HackPrix • IIUM Malaysia • CodeWave Hub • ICESAIA • Speaking</span>
+            </div>
+
+            <div class="rounded border border-light-outline-variant overflow-hidden bg-light-surface-container-low">
+              <!-- Top Featured Highlights (3-column attached strip, uncropped) -->
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-0 border-b border-light-outline-variant">
+                <figure class="relative overflow-hidden flex flex-col justify-between bg-light-surface-container-lowest">
+                  <div class="aspect-[4/3] w-full overflow-hidden flex items-center justify-center bg-light-surface-container-low">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrCViQUINQQ9Y0vi3vOE8XqTQMLKsQE8Xwo3lpOSdFufcT3Kr4-wOYjakECye1bx7oCcfKXY8EaSN53j7C4rNW24Kz6vO8VxdCIN-4tmvWNClRf1p8oyTFxvTpLFcFgPzC3izwWzIEz7ezw48MI0AfwoSOHTAySZFLSqXGsl5cbNENbgklO-DFiBCPvA2CfbGdFuoqcFP28mBtWKE3Y4EECw5t3P35lN0vC0KBEVr1cJUPJiWUMBGkHNMw" alt="HackPrix Season 2 organizing crew" class="w-full h-full object-contain collage-merge-img" data-stitch-original-src="fee94f14268ead1e===../../uploads/whatsapp-image-2026-12-18-at-4-34-15-pm-2d0ce7.jpg">
+                  </div>
+                  <figcaption class="px-gutter-sm py-gutter-xs font-label text-label-md text-light-on-surface-variant bg-light-surface-container-lowest border-t border-light-outline-variant relative z-10" data-design-text-token="label-md">HackPrix Season 2 Organizing Crew</figcaption>
+                </figure>
+
+                <figure class="relative overflow-hidden flex flex-col justify-between bg-light-surface-container-lowest">
+                  <div class="aspect-[4/3] w-full overflow-hidden flex items-center justify-center bg-light-surface-container-low">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrBH071nqXV5A87MAf4cy7gPynsk7jHFKYtD493FoBuWdMEhvv--E7AJyajMSCPX5gWAouLZ-9b7TGThXoD545jzF9Ozlyi_FUD2faiq7-7Ds7XNI7Kzo6E2A3Q26XsRFpTe6UbUJOa3AiChH-sNCfhz9Bsoa6eioQwxpZjAQ8AWtgqxAR-jvh4aBQLrY18nPGRZU4GxrdxuBvCpoqwbNLTN4uZ3NqKwlJFg1PEh9X5Sr4PJIaX_hC1iTZE" alt="Speaking on stage at Draper Startup House" class="w-full h-full object-contain collage-merge-img" data-stitch-original-src="549d2ca3ab197e69===../../uploads/whatsapp-image-2026-12-18-at-4-26-49-pm-98b1ed.jpg">
+                  </div>
+                  <figcaption class="px-gutter-sm py-gutter-xs font-label text-label-md text-light-on-surface-variant bg-light-surface-container-lowest border-t border-light-outline-variant relative z-10" data-design-text-token="label-md">Speaking @ Draper Startup House</figcaption>
+                </figure>
+
+                <figure class="relative overflow-hidden flex flex-col justify-between bg-light-surface-container-lowest">
+                  <div class="aspect-[4/3] w-full overflow-hidden flex items-center justify-center bg-light-surface-container-low">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrCco7ORN0Qn2FAsr3KlKCrqHyfeO093MBmcNvMTPLBNthaJ9duk-F46kYLDrd9-oHMpZ6GSdPAkLdlNilAdd0FqjgxbwfM4PWeyx21ojFEhxhKDhiCX9uFFC0l1-VMROg38O4k5qeFm87BKcoFKsCC8-dlgP0-27vDiz5J7ugyp2wyqVhSDlayHjMTjkAk3fW8NXy2kRrCGT3KjE4Zc9cHr8HbyipSt4klRKaxYR9QHwEvu8TKzWusmMw" alt="Receiving IIUM Malaysia Certificate of Appreciation" class="w-full h-full object-contain collage-merge-img" data-stitch-original-src="b744773dc83be71c===../../uploads/whatsapp-image-2026-12-18-at-4-27-29-pm-bda833.jpg">
+                  </div>
+                  <figcaption class="px-gutter-sm py-gutter-xs font-label text-label-md text-light-on-surface-variant bg-light-surface-container-lowest border-t border-light-outline-variant relative z-10" data-design-text-token="label-md">IIUM Malaysia Internship Completion</figcaption>
+                </figure>
+              </div>
+
+              <!-- Seamless Natural-Aspect Masonry Wall (zero cropping, attached edge-to-edge with blurred sides) -->
+              <div class="columns-2 sm:columns-3 lg:columns-5 gap-0 bg-light-surface-container-low">
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAcvnMpptpvtUOW60B-Q6YAZ35eVTIqYk9NlpSBUIM16qFWZiXN-KNSx0-PKMsxcj5CJqceR6TJvq0VOvy4tSdFpVRrtKCebIjbTAHGmem8gHO5DiYenavXvw664Hj6Ql7_o7TolzDnOw13VzLSCCo_LDnqIUBi-kuHFGQLQFljxt66JOoyqqwehxQM1hv0O-Kjng5gKyds0zPJU0LrW5aSweKcUEiTf4gAkJdgMTVqb0v7hB1T4DPLkA" alt="Tezos India speaker session" class="w-full h-auto block collage-merge-img" data-stitch-original-src="125d3e7b2ef75511===../../uploads/whatsapp-image-2026-12-18-at-4-10-56-pm-96bc48.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCqFiTGM2uWEgPyzlN8OXg8k3fcbRxqfmmN6DCxE2ySlyFQjtU-a0bJezk3ozwBILbbXKHUiuX5GVUFmxf76FeKRYbXGq2_dP9dXK253tQCFBY1pbmyEkSweIEl7bkZf9hLZn1Us9bMugP0DEoFTt3rvwWRfwtJzy-9LWr5_3R1fnUAmc1gqRY5xF7Mes8jnhvDroUYIgpmLqtVsbSoxfBt07AMHDePKJm8l4z0aAgi8RcwaJie1miSTPI" alt="AppFusion 2.0 organizer award with team" class="w-full h-auto block collage-merge-img" data-stitch-original-src="7a33e70a114c4bc1===../../uploads/whatsapp-image-2026-12-18-at-4-10-58-pm-6f400a.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAfIHvuIzA5mPJMUMSxNiHoE7dUKaCdpde2n1g0HcX-DbXrcZ-_cFABvIw6y-daURSmlKZ_QLuk4PSIw8J94lmYOE_Uy9C3ksa0aS1M0MEEXx9GtNjilCglxI6sfziVO8OUEICnI29HI_yyHqgLFsHCha4JbS0X_jzvyAlYYagVbaEH4_wOs7BFrf8fNsm_5Zei0RsTLjv0ayOhCCsrm0x_Riy48ASK_0KhvoT1qQ1Xp_E0Bs41F6U06SE" alt="ICESAIA-2026 IEEE conference at Methodist College" class="w-full h-auto block collage-merge-img" data-stitch-original-src="e368ef9299041db1===../../uploads/whatsapp-image-2026-12-18-at-4-11-01-pm-7e6921.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAa_goSEzWsWqZmG-8BhdcJsejAq7oOPQsLVR7OWk-wxyTMgyVTwSRnH0c0to3opvMOR-IEteuCfNpKKxPpKoQ3abtl-d24tq6ofGZffoHVehKeKe9URVa7R1EAmvL5QhbMmWo351H-BMqrTfwhJEu771u2NBCoNpKzuUvavmcZIYLvzqON6kHzPZ6iCV7-BAWsozbvFc1AXMNswKczTR6ntijDSrWoHk9szmWwADDcZDThNDXH-TpKG4A" alt="AgroBuddy team at Vardhaman College" class="w-full h-auto block collage-merge-img" data-stitch-original-src="e28723cdd3ca5248===../../uploads/whatsapp-image-2026-12-18-at-4-10-59-pm-622539.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCql7vA_4m1JCQZwLcxtQ2oxy5GnWIRV8z-W-e0zJhHOCXp-G4l2w7Rn_EtKbTRTZdq1Km6I-DZZhmoasDE-7LQ5hxAjMHWFFnZaI5wO1usyLZAPqBD0NGtW7ft0EoRFBNI6WcFKZl8dCvTh5ZbGRYh7t3WaV7011Y5RQ_s-mZGUHTvHe1sL29CqAdxnWXhfgVRvmERVylT5w4Nguzw23RGsHrEEStj0BzEU8TG6r49uiqVXcIHK-Dur-c" alt="BITS Pilani Hyderabad Campus visit" class="w-full h-auto block collage-merge-img" data-stitch-original-src="7dc9af7265dc0756===../../uploads/whatsapp-image-2026-12-18-at-4-11-01-pm-60299e.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCuCvAsIdKgOjJeQSW0LWpDzubfvQ8kdD4pA1R3mHy74GA8Rs6DnmHijf4n903TjSYOgsSlnWhPAClflguvzm9lQRwHnU0wEysp7OSGCFMqIf7pndxsX0b-nFEqMfFQ4scTKLRpSvW7zf1XckRq3oBji1BF_5IqRpk5q3GoJOuR0RzMki7dSUVMv_57t8EZNwCfwX8_UVGT8bbdSEdOwwWqb8p0RsyVrDbFxIJFQQVY7zxqhwDTJmLEP6o" alt="Tezos India community group photo" class="w-full h-auto block collage-merge-img" data-stitch-original-src="ba628a7ab4d3b39d===../../uploads/whatsapp-image-2026-12-18-at-4-11-00-pm-becf2b.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDIzQda-swdLqrQQORbNFydQx4f_O7oYOO6_PAxR0yfT55e3eJ4Rh2HH-1xFNymPGOftXN1QM9PJDWf-DUZzeP2VlQZxI5bEgcRecr0coSB-NgYd2U9iEzrqs_c2lhN59EmIXZ_tIOT6LkFLo0vMBfW9yiXOk_q0pbUxNKA8jBEb4LTrcIXiAuTKF-c5cYhQ1Rc1u29wrWGBBgAwphZurAxJdcrRnkZ_32GMNZYgH9P6qjgSxvH5I2Y1FA" alt="HackPrix Season 2 team and security partners" class="w-full h-auto block collage-merge-img" data-stitch-original-src="9f3bce6f89adf166===../../uploads/whatsapp-image-2026-12-18-at-4-34-14-pm-5c2369.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDSh5_BmsENSTnn_efcpEq_irQL-XXj8DOTspAwE-MDIpenpAA91pxXKngnnZtTWbAtBn-B-DDRDrmLeh___qqwCOcrxd4EAeUBsuLOQ2BvSQp_Id4lWrAipwd2SduPG7R76f13h5OJVPyjLLC4pOa2jJTU5kxUUjWiBIDm8eCAOsp7W3rfJHCNy7jROa0NpcCyLQqr15e_RwyraNq6O27ksu09Dq7HPYHy2AFjncfCLTY7iV33VAKXzyg" alt="Canva World Tour Community Labs Hyderabad speaker" class="w-full h-auto block collage-merge-img" data-stitch-original-src="4c983bb5ee54cb34===../../uploads/whatsapp-image-2026-12-18-at-4-39-07-pm-a68cf2.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCHWRt3Sx_2Xh0xZjLtevLGmknfctLFyEMPDupeV34WVwmW5t-caDIbPOLWjcCDXSsLT44NJXU_SbgfKLbtbsMHEgtSDSz6kucMxRiJXn2krFFEGb6CnritI_Vn-5Skofc6cvuUW5SvA6wmai4KYjycg1dVn_II2QH3ooA2r-SSzenszVMuMQ1sQY7UcO7ckTZqN44hFqFDRWvou_1nxrfLwjQcES3KpnCl7x0I4X3wyahNeZc8Ul-jovg" alt="Presenting at LIET Auditorium as CodeWave Hub Lead" class="w-full h-auto block collage-merge-img" data-stitch-original-src="fb03c66a41ca9280===../../uploads/whatsapp-image-2026-12-18-at-4-31-54-pm-a8289b.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAyn9fHqNpXyslH-wsQPyswLRIqx8DEDFRbM2mwP1vktLfE4YW6uwtii3LR0lBjwf4hSCHjftgK_aZUJR33WNvraJAbReKJ3HyOwQ9Cu_nb7AeFhYvCC-qDN-lU5hHh4DZx-C4o0XMjdvdRlbzhittxlz79yOy1Jlb_W4VjT6gC4u-tGfa3hRpnQM71EbluaHJp0RizCNEKWK3yeCmhPYmldWdlP7uBFPz_h0u7wNAjKaZmUOb6OgMsVw" alt="23 LIET students completing 15-day internship at IIUM Malaysia" class="w-full h-auto block collage-merge-img" data-stitch-original-src="ea3eb4bb42774c5d===../../uploads/whatsapp-image-2026-12-18-at-4-11-59-pm-2fdfc1.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCaE5a6uSVgPDY0r-RydbYqxz4zusx3wzXUOrn96i-jPdQxGb2G5QacxAbbaKqPbp60T4WRteh8O2yTp9_eAs_D5oIYhCzazTLmageQ4WFdcVES25niH3RuEAJHths5gXIBEIV5pjYIWBIfjCjBcFz32EaZphH34UnfRe77GghH_cuLUZBe1Hwkuo-RngLKD6HJEqzYQNFPdX7jY9q0a1OfORoRBC-Cido-X9auhRSV1jXFakTWKsvsgDw" alt="Stanley College hackathon certificate recognition" class="w-full h-auto block collage-merge-img" data-stitch-original-src="af43767d13353f0b===../../uploads/whatsapp-image-2026-12-18-at-4-11-40-pm-e0fb74.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBpygay-ab-xP0D2hW1E-yfGunOkb-OjNBKND8AVSHG4Gr_SEHbfjFK0ol5XCaLDt7zfPDd9upzlEEhan6nCd-v4utZtaiGPZESFOd2CfA1DKSagPZjLXRizFJTReNFN24LptWMC8MT6UafYoDISrp5kpE-J2guTUSdouuYgAHTI1BXkEUt5agttHSYa7_01djvbfcwScOBiX8ICrfetcRPHwA-rf4FLuIENMXhRp3V5ElsoVep5w7zF1E" alt="AppFusion Appathon Judges and Mentors poster" class="w-full h-auto block collage-merge-img" data-stitch-original-src="8468e6eafb2c50a5===../../uploads/whatsapp-image-2026-12-18-at-4-10-57-pm-b920f7.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBa_3r1vggU-NA2eEDrOdV9XFe6_VY_nBLB_ZXYGhhxXHYa3UG_8_-BDZURfCHsdlUhhUiubMrimgmXFpQq-m1ljsxQShN4CVuQqY654eaJsQ12QeNUQJ87z2PGN-LYbNbplp280Px2dLb3FkNAKICMGINIFw_yYJHSzPGF3tefqxfUs-uEtgJZMZG2nWxQD6lm04LezhQvqJeq2nLZtiOGubupO1tiB6aENYgjcfuC0rs061Qh_O8Ll40" alt="AppFusion 2.0 organizer trophy presentation" class="w-full h-auto block collage-merge-img" data-stitch-original-src="64edbf18e240308b===../../uploads/whatsapp-image-2026-12-18-at-4-10-58-pm-27f428.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBSBrM_McC74pWAZ9QQ3DEbbRsPuKqq9qJDcZiyzrq15_AFEhlwd0NRO5b9w-opBqM5HhdmzOmZFdo3NbpWtBoNF9ddtTDesbdF68x84EbxdoelueL1sTqC3MHDf33uGtK6-sIUrykmtKsGtox-BPPyj3FSpjIzqFlOcHwzQ2ZWTN4iWy9TlIZonUiwp45eOy15uxzgjE7TyIMFi-7iehy_zZsyRE0NVCJGBEqEs5JRYYypQoPs_MOXEw" alt="Vardhaman College hackathon certificate" class="w-full h-auto block collage-merge-img" data-stitch-original-src="c0e0cd130e0e85ea===../../uploads/whatsapp-image-2026-12-18-at-4-10-58-pm-16a0c8.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDy8g_VmNC4M78zifTCZ0-VcuXhBAmrcQo11Ki6B1sK91c-1y1FiwB0S7udIzz3xPpyEHc4lNy8ksk2VwJj7J81Dti6a2g5ju2FgyVM3OrYB6o8jdwtqkKAUq6Onr-YEjri0LVid8eL5fGzscKPdQBOkCA7O9_dwbZWnNZaKc8flZQ_DVoJA6t-Gh5E-maDWEp7GV98bT8zqrNl68IYE_gjz2Ls1MjlE1_h48-LDc10ACkKvrBTtDSfvZ4" alt="AgroBuddy project pitch to hackathon jury" class="w-full h-auto block collage-merge-img" data-stitch-original-src="0d934a1593e1aef4===../../uploads/whatsapp-image-2026-12-18-at-4-10-59-pm-3efaa7.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBW-LSUTq5C2wB9cJ2ReLh1Ov2kOLjI2APpjqIRqQoRY1SzSLZfa-nzAXlZkXrz2kW6r59IGDqlu4H0r67RrkqmanFGWjQGJ8_Go1eW3rCTDC9__C5bKe2JFCrAKfuIXcNmo6KwrQ6bhGQ1-V61QZb8NicnaTMs8oAcNhlqMnaJ6i7qXir6zcXpgCORDvAlJiP14-PDJePMU-5TY8NUsnff_zVN7pd6WLLuNXZ0fQnnBCi2hgBlRdmhsw" alt="India AI Impact Summit 2026 valedictory certificates" class="w-full h-auto block collage-merge-img" data-stitch-original-src="e036e53d8f4e1a9b===../../uploads/whatsapp-image-2026-12-18-at-4-10-59-pm-370613.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAWUjXwd8MMWEhshr5Ecyh3Dtbctg-q5xDirbql_MShwI8mOPvjEDD2N1IH3lDzBC_tTgARjmYY4kAmfLyrPX5qdWxn4kXDqHV2nA1I1ZHCnvS4KyjX0yQzLozd3P6HySapj5YdghkWwXRmTpvnuNf1nLxnrYziikHGoCF9RaK20EAZfwTS3gBZi6YmuSM37UDbUoGwyAAERbNDKohFS9f-Gaq-smJ8sOrxZkmHr69RhfnBx1WC1FiqUw" alt="Team group photo in college auditorium" class="w-full h-auto block collage-merge-img" data-stitch-original-src="8ea2fc08f7ae49c0===../../uploads/whatsapp-image-2026-12-18-at-4-11-00-pm-5a49d8.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBO-8cZgDq9ycflLtoAiXpXSnaBMfRdx7OhQ9RJman-MREVd7ayH0vWTVc-DFNqvGoPkScGceL-5LdZrv5f1Jughvx9Nmd_WeSS7YbeMDg_VtD54nRxglibSbBH0v2TxNdtQ2WtwTWy5e3HcJZ6RH27rq9wsBBZOpjQm8p2Y3Eor8MSFBCzTfRH40ycuLXp6fHIEOXJtJ5Kze2LbvdG5g1OrBuvbleMTVAzk7lRWrSS-_A0mL95m7hRRBk" alt="Building AgroBuddy prototype during hackathon" class="w-full h-auto block collage-merge-img" data-stitch-original-src="e59ed249ba634582===../../uploads/whatsapp-image-2026-12-18-at-4-11-01-pm-76b262.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAAhY4kygnp5b7dIx86LFx6wA-hlQOLWDTv3F9uVV0jS4RKkIOHXPXs-NAELWdybI90WEtzp6WS1yNZus7Q7Vr4I9JPPWeWwRnvwK_SM26yHC8RhN6hoWGwdh7BSEg2nqavF64YtWLQVOQGk-TVTHlLIcPFKSnK3xxbPEeH9qcGySeCyAi-zKtL7wpehk2enz0uHhaq4kM6oLu660zxJkAsULVB4mektXCI7p4XHOSmN9LOggPzQ1diiNw" alt="Engineers Day 2024 Open Session Code Retreat" class="w-full h-auto block collage-merge-img" data-stitch-original-src="7cc05a615d3b4beb===../../uploads/whatsapp-image-2026-12-18-at-4-11-02-pm-034d79.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAwdp_Q5Kc-uVw5NxlpB19sJoCSxaDwkpbrIBkbd0Hb5QUqUNBG_bf6fkjfWXEwf9cM5L4w9URpokfmcq8IIMydynxjg9FwBD1KaQMw4j11AOka8kFJoTBIZfnqYJokLdGxlsVH4q_g_ix0gtnJJ0tA0yRzKnw7g7gMsovwwHHL3H9fAXxlz90FRk724ZiUNqsvpmsNFHT0QihgbaMMZ4O4W2PXFvXogz5rZF1EsAGASu4HfYxPcMQHmNM" alt="Tech event backdrop portrait" class="w-full h-auto block collage-merge-img" data-stitch-original-src="ae81c418cd513c4c===../../uploads/whatsapp-image-2026-12-18-at-4-11-02-pm-f34a37.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAnIy0hD3bDrOQ7Xa8ctHFztaNEQ1kf_ZTLthUTqDkeyBv52rm8y7fBI-DulFFYGx5kCdgdCi6CgqRdte63pdzW-cLGTBU9fPm9bIARdCh9UfUmbmKvf0nG33xshcVrSU0wobIETt3uQaoMO7ZYw1-rHKox5QNwbCNSls33j7W1OT2BBZVmkSK8cw-HYesLoE78x9_7y45yq7EGHs6_oK3qDvOj9dUXIw5DWsre5Zl_mq8YIRZV_VNEhRw" alt="CodeWave Hub committee banner with AppFusion trophy" class="w-full h-auto block collage-merge-img" data-stitch-original-src="957fb479415dc4dc===../../uploads/whatsapp-image-2026-12-18-at-4-11-03-pm-e8afa2.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAAECKxqTU3YlJh1rki9H2YHJCk7Mk3Tj2G6qeLEqrpH3ljtTcmMTjxcTX1BuodPyFS_StqjWET9VI47ufxc8C1JG4iXlYpnhdK36kdrtEOB-9Qbl-xqkyhcnWg279V9Op5IZVWYYJuJkowPHSydQzQ0EJaxz9sAGI87gutF564GSbabHedIB5VTSNxfLtuqeonUgPImRqogrL4g3JTB7py8cvkrcJ6LvpyrPN9MHoj-eJKvMbbIrfbDw" alt="HackForge 2.0 partner backdrop" class="w-full h-auto block collage-merge-img" data-stitch-original-src="b82d6c825796dedb===../../uploads/whatsapp-image-2026-12-18-at-4-11-03-pm-7b7084.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrB6YLdBWar1raxPy-Kx9K-lig_8J345zYtPF2su48OaIv2HIfL966bOaDdKfiJHkfWVwJ0T1pNjFJMGSIRopnnQysdcEZ998B4JLC5X8sJLMgxp9HZLQNPSrV2n7J7GrUv3NXLUYPmW1pn01CuAlhrrBn8lW6gxx7F-aLGEubG_xVYh1NtL6FUGazOUI4I7PV4wJpYAcNFrlC4sohDX-PxqjNNgpNoGKt1mFciqCvmKOS_FWAeocMQ8FQ" alt="Engineers Day 2026 TechXplore felicitation" class="w-full h-auto block collage-merge-img" data-stitch-original-src="fdadbba09ad714f7===../../uploads/whatsapp-image-2026-12-18-at-4-11-03-pm-eb03b8.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBJr42aCvf54jk1xdqlGlou628BIVUPtrNJFHgso-Jrs1jBWMeAzbNPXKr1LnwPBTzo283NDftRmmQZAs2jdalj8nHgod7nHAy1K0tWlTAcm-87aQnXg7fTgxF8CkdwMTNtk_tQhWpC0Xou2bJEXSglICWZhPhrJ_L2a9IfGwvELjyJSxA7aOe9O9yuqI_Rufn-eq-AEYKKpRXDGNtx9eMAIc0ETgUsmBnXKr3RH00qLBJpiU6JT4klSdo" alt="Faculty recognition at LIET" class="w-full h-auto block collage-merge-img" data-stitch-original-src="92e9c493c67e9011===../../uploads/whatsapp-image-2026-12-18-at-4-10-57-pm-c52486.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrACLiKZrhq1772Z0uH_J_nP-x39fJ3BdmTijVok4ic0OEOWMRdE6PC4jZincE8jn-WuTdmixoUzDGwWJk6zhBW0LHJs8SMyH7Ri_FFKsmGbyz8JN4e3tO6j2FT_sGPYa_vUV8Gei85QHFLmt2xAMq8FxIdMqfOvYTOZdDlnAWmVAHrC8VluSAwN8bK4hUTiP49QfT6ydc_h4TT0keC5icngznQ-A2q_Nd83oruMmNN6n_JodWVtvHOFjJw" alt="CodeDay Hyderabad mentoring and community group photo" class="w-full h-auto block collage-merge-img" data-stitch-original-src="ddab5b8957a26da7===../../uploads/whatsapp-image-2026-12-18-at-4-25-17-pm-71cc44.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBQCgjUO2YxFuxBroZo_lBdDJrr8qOUIi5_D30dZWGRUpDnoolmTuKl62AmLY0MyQw-K6R7oSzLH9hDmgwhe-IitvaH1nzctGHImRgNLkenhVXoQ4jRljriN41nBWWQONDQ53Cf8da6FCCXGIsNVvbiOpobkLYx-vlUk_V8plV2fhuL2B4lwwf-vfepuywU1C1_4wXRG73i3DP-gSQc9krlTf7uYdVL769oyeUtKdEvQndC3oEODWaY_3s" alt="Engineers Day 2026 felicitation at LIET" class="w-full h-auto block collage-merge-img" data-stitch-original-src="62e24459dea84c8d===../../uploads/whatsapp-image-2026-12-18-at-4-39-59-pm-ed3110.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAQiS8JvnV82lUIaTjzpRnQNVYwj48BQ_MaapXGEY6LDOW6i1Ix42ehQmodhwZQ3iK3A3ldPLdUqUvxk3jxBYE4ITYyd2N3s7EZK1xxUPHZHVVQvrjGPsXlaSsLDhrgmX-8k8iTUl3EIvgtWlZYVBeM_bUyIiwZFfDBGSjgPj_Cf2ZFjHdwFU0f_So_a5LA8jQ7FC5fnImpOAImRIJ0XVfKQdB5F_LoS3Ti7_L80s7xVoej52ZlOtp77Wk" alt="Engineers Day 2026 awardees with trophies" class="w-full h-auto block collage-merge-img" data-stitch-original-src="6b292ac286793475===../../uploads/whatsapp-image-2026-12-18-at-4-36-46-pm-8150e8.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAyBXnvyzjPunc60Gi-El2KMYM0ttvaRw4zd3kfqrqu1U0fDDv15djLiuiqxjPttzhHawKTA6gMKgOWakMFqtXehn5trDv17JGQnqcuwzcLJGRbQNt6B5Z0icgKrNbgj0nqGjmcEMiviB0ksh25CHhgqwOcuY6GgYefWWC2LvCY--sMiuwglyn7G56-P9j9YuPzbxHR6ZUZnyhpq9B6nQS2o4IJc7YsV_SeUhPsQ-stIVyM28P5rH2m6A" alt="CodeWave Hub Ingenius event award ceremony" class="w-full h-auto block collage-merge-img" data-stitch-original-src="23fcdcabca3805aa===../../uploads/whatsapp-image-2026-12-18-at-4-35-52-pm-f79d79.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBDgcl38OzjxmGG18Tf3-X4t2c8kQnx8XXxMdz9WJ09lj1HA-AWB6WrXAGpOrARuQOgvLyaPlqqBM7IfwR9QbIlDklqWt6pYipE1if8b51U75_HVzopvE69LJ2BIIeynM_Xy9sANBu4ij_yMsu2dZ1tnxVPhpX-AQgiKfp88LKrQNqQyXoXvNG43kxD7BpzrmUh_MpDnH_RTi34K2qtgolhwmlz3EEHf_t8bDUyrPufKcksQJFevjgUTQ" alt="CodeWave Hub backdrop and GitHub swag" class="w-full h-auto block collage-merge-img" data-stitch-original-src="82f4acdec45ad973===../../uploads/whatsapp-image-2026-12-18-at-4-10-54-pm-76b579.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDMBwUru9tpQJ4bFgKGCd3BCykxlxazBMxH4chFU4WZmCZJzedLptOPVosRWAiR4TQakJHospjm1i8zGMts4dK_xueA-ZVAvrbbgTJY8nQo9VuU3NDyXHHaRBMjmoDRCnniy6Ni3PCVPOhdgKbw8Ndi3IplkUgq0YytyYHOM5YVB2pUCEmk97Ansbyo4HXPxNZvmauFgIMTgPffFxWHVfNvsmm6df_f_ylnd2T0JODAxCv0rtmEz1qXmO0" alt="CodeWave Hub Hacktoberfest booth" class="w-full h-auto block collage-merge-img" data-stitch-original-src="49c40a910a6608d5===../../uploads/whatsapp-image-2026-12-18-at-4-10-54-pm-79ebc3.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAJJ-Mc5U8t9irD_whkwrb6wirKHs3CWGi1Ykhf_p-lMiuFVMGEUXN4r-eLSgiaU-T3IijGMdyQi23cg8CihoN0O5i4PsQzEox1uXc0mJIr-14Pf-rg2KCQ7BANjpZI-UhcdKWnqWc-82IELMUarzXCXj_8OsVyL7BMumYOOYfC166idCoh8fxexhZs_3gl2Qm9GeYBez0xnX2ebkMRASp_313bvTPNr0B-XXvoIv2zJRxdsfKhgK6-wQ" alt="Technical lecture and whiteboard session" class="w-full h-auto block collage-merge-img" data-stitch-original-src="b1a284a0b0b76461===../../uploads/whatsapp-image-2026-12-18-at-4-31-29-pm-37f917.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrC97xYn_1TsMZeGCNNhmYg4Z5eyEOBJF8cgHRiIqW9R84J7NMON4E2LNpklNgfo7YAX3CDPqhlmIgA-aUFZ9Y4E9R38MGYSaWFIYDE51y9UiiJkBHk3SMI1evGUCLNJtLtcw9F-h0Jd6NHsySdD1_qNKVZ1iUR-HH0BB6-15K33DH5vf4YsJG-5KktlaY-CW7d9pb6muEyq6-YqukpwIWt0vAwcfC5fh4h1aNp59AfpQKhV4M-JlYorWt8" alt="Working in IIUM Malaysia lab session" class="w-full h-auto block collage-merge-img" data-stitch-original-src="96183b114fb58eb8===../../uploads/whatsapp-image-2026-12-18-at-4-27-42-pm-0f40c5.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAnpZxE1Bq893_sAPyuZ0gkeLdTtdwuU41u6tPN4F7QvSWDL0SHnJ8BCi_x3oOfO2HLPkxgOT8XCz1xfc-_HKxhoZGHavqnkpZMs8Ce2JQhTIFYZcNeVLhmZGKTDx96e2rlbs5mAdReiLvMrQ9pC6lChKB5QwdkSLL3ftufybmQnNHy97GaiH5eFj-Q5Gg9fHlVp_1vbnhAwbbAaBUq5DQ3sBuZ0K387HTSmy9vs8iua5ROdO4k5hDb-w" alt="Community event moment" class="w-full h-auto block collage-merge-img" data-stitch-original-src="6b7f07040ee72718===../../uploads/whatsapp-image-2026-12-18-at-4-39-58-pm-1ccd70.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDV64GVKsQvWlgD8tLqehvm3-UvJOs1V1GkNbZOeOZwA-JxdN7Wko_v0L7U_xQ2gPjiunK5zJ7ulalAqXATmrROBvhRcuu5GVUg2aN2nWJr1xUvtRT4K_jRo6J6dqlwsJFniF1uFFZPJfXUuRnTZ_YGEa3xOLYjA-uR61iIq2E-6i4FPHGfCzbCaeMASdViDQAeEa0t-rcYvE9p-vHPPcjjzJ4EL11UdtvyZdqUYdk0omOu4LWaSzeRJRQ" alt="Evening stage address at LIET" class="w-full h-auto block collage-merge-img" data-stitch-original-src="3598fd0b058d5ecc===../../uploads/whatsapp-image-2026-12-18-at-4-10-54-pm-f5ef49.jpg">
+                </figure>
+                <figure class="break-inside-avoid relative overflow-hidden m-0 p-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBGfWqtdgh_w7_Pk7eOoofvgXMibMA9jhdCowjZ-dSyewtx4w5Nl9X0003wtSch0TW04IBF-O88VKFcz8JCIEXu8go0x5jvuAhsrsL3eIuZ5ZyIBVsdk5EB09lQ1NIUtHM8JTHXaN4O6Lc7FXDIuyCfUmHQrs9hLIBu3f5iYLofhTcpX-y8E3UzAsooLrkJ5iaAXeNx0YPBeOnmfME80s4KIXW8qZgqbyz7AjZNVBZG5K2YILAPUYThka8" alt="CodeDay Hyderabad staff organizer badge" class="w-full h-auto block collage-merge-img" data-stitch-original-src="e1e0cc2d817f5be9===../../uploads/whatsapp-image-2026-12-18-at-4-10-55-pm-e873d7.jpg">
+                </figure>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-low">
+      <div class="max-w-[1200px] mx-auto px-page-margin py-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Mohammed Yousha Khan</span>
+          <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Career Interests: Software Engineering • AI/ML Engineering • Web Development • R&amp;D</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-md">
+          <a href="mailto:youshakhanstudent@gmail.com" class="font-label text-label-lg text-light-primary hover:underline" data-design-text-token="label-lg">youshakhanstudent@gmail.com</a>
+          <a href="https://github.com/Youshakhan72" target="_blank" rel="noopener noreferrer" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary" data-design-text-token="label-lg">GitHub</a>
+          <a href="https://linkedin.com/in/mohammed-yousha-khan-868a912a6" target="_blank" rel="noopener noreferrer" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary" data-design-text-token="label-lg">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const tabs = document.querySelectorAll('.resume-tab');
+      const sections = document.querySelectorAll('.resume-section');
+
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const target = tab.getAttribute('data-tab-target');
+
+          tabs.forEach((t) => {
+            const isSelected = t === tab;
+            t.setAttribute('aria-selected', String(isSelected));
+            t.setAttribute('tabindex', isSelected ? '0' : '-1');
+            if (isSelected) {
+              t.classList.add('border-light-primary', 'text-light-primary');
+              t.classList.remove('border-transparent', 'text-light-on-surface-variant');
+            } else {
+              t.classList.remove('border-light-primary', 'text-light-primary');
+              t.classList.add('border-transparent', 'text-light-on-surface-variant');
+            }
+          });
+
+          sections.forEach((sec) => {
+            const cat = sec.getAttribute('data-category');
+            if (target === 'all' || cat === target) {
+              sec.removeAttribute('hidden');
+            } else {
+              sec.setAttribute('hidden', '');
+            }
+          });
+        });
+      });
+
+      const copyBtn = document.getElementById('copy-email-btn');
+      const copyFeedback = document.getElementById('copy-feedback');
+      const copyIcon = document.getElementById('copy-icon');
+
+      if (copyBtn && copyFeedback) {
+        copyBtn.addEventListener('click', () => {
+          const email = 'youshakhanstudent@gmail.com';
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(email).catch(() => {});
+          }
+          copyFeedback.textContent = 'Copied: ' + email;
+          if (copyIcon) copyIcon.textContent = 'check';
+          setTimeout(() => {
+            copyFeedback.textContent = email;
+            if (copyIcon) copyIcon.textContent = 'content_copy';
+          }, 2000);
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
