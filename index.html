@@ -160,7 +160,22 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </style>
   <script>
     (() => {
+      const imageVariants = {
+        '2026-12-18-at-4-10-54-pm': ['', ' (1)', ' (2)'],
+        '2026-12-18-at-4-10-57-pm': ['', ' (2)'],
+        '2026-12-18-at-4-10-58-pm': ['', ' (1)', ' (2)'],
+        '2026-12-18-at-4-10-59-pm': ['', ' (1)', ' (2)'],
+        '2026-12-18-at-4-11-00-pm': ['', ' (1)'],
+        '2026-12-18-at-4-11-01-pm': ['', ' (1)', ' (2)'],
+        '2026-12-18-at-4-11-02-pm': ['', ' (1)'],
+        '2026-12-18-at-4-11-03-pm': ['', ' (1)', ' (2)'],
+      };
+      const imageUsage = new Map();
+
       const localizeImage = (image) => {
+        if (image.dataset.localImageAssigned === 'true') return;
+        image.dataset.localImageAssigned = 'true';
+
         const source = image.dataset.stitchOriginalSrc || '';
         const originalPath = source.split('===').pop();
         let localPath;
@@ -180,7 +195,12 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           if (!match) return;
 
           const [, date, hour, minute, second, period] = match;
-          const filename = `WhatsApp Image ${date} at ${hour}.${minute}.${second} ${period.toUpperCase()}.jpeg`;
+          const timestamp = `${date}-at-${hour}-${minute}-${second}-${period.toLowerCase()}`;
+          const variants = imageVariants[timestamp] || [''];
+          const usage = imageUsage.get(timestamp) || 0;
+          const suffix = variants[usage] || '';
+          imageUsage.set(timestamp, usage + 1);
+          const filename = `WhatsApp Image ${date} at ${hour}.${minute}.${second} ${period.toUpperCase()}${suffix}.jpeg`;
           localPath = `./${encodeURIComponent(filename)}`;
         }
 
